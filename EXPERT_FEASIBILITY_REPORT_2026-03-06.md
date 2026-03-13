@@ -1,6 +1,6 @@
 # Crypto Algo Feasibility Report
 Date: 2026-03-06
-Project: /Users/mini/crypto_algo
+Project: /Users/mini/crypto_algo_autoresearch_agent
 Scope: Strategy architecture, anti-whipsaw controls, v2-feed adapter path, and historical action-churn comparison.
 
 ## Review Board (Expert Roles)

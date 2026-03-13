@@ -14,22 +14,22 @@ def parse_args() -> argparse.Namespace:
     p.add_argument(
         "--long-sleeve-json",
         type=Path,
-        default=Path("/Users/mini/crypto_algo/state_live/long_sleeve_top100_latest.json"),
+        default=Path("/Users/mini/crypto_algo_autoresearch_agent/state_live/long_sleeve_top100_latest.json"),
     )
     p.add_argument(
         "--data-json",
         type=Path,
-        default=Path("/Users/mini/crypto_algo/state_live/binance_unrestricted_365d.json"),
+        default=Path("/Users/mini/crypto_algo_autoresearch_agent/state_live/binance_unrestricted_365d.json"),
     )
     p.add_argument(
         "--memo-path",
         type=Path,
-        default=Path("/Users/mini/crypto_algo/state_live/long_sleeve_latest_action_memo.txt"),
+        default=Path("/Users/mini/crypto_algo_autoresearch_agent/state_live/long_sleeve_latest_action_memo.txt"),
     )
     p.add_argument(
         "--state-json",
         type=Path,
-        default=Path("/Users/mini/crypto_algo/state_live/long_sleeve_live_state.json"),
+        default=Path("/Users/mini/crypto_algo_autoresearch_agent/state_live/long_sleeve_live_state.json"),
     )
     p.add_argument("--nav-usd", type=float, default=20_000.0)
     p.add_argument("--shadow-csv", type=Path, default=None)

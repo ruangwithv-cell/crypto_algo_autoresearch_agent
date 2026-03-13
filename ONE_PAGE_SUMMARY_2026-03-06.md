@@ -37,6 +37,6 @@ Replace discretionary, noisy short decisions with a fully systematic and automat
 
 ## Key Files
 - Full handover report:
-  - `/Users/mini/crypto_algo/SESSION_HANDOVER_REPORT_2026-03-06.md`
+  - `/Users/mini/crypto_algo_autoresearch_agent/SESSION_HANDOVER_REPORT_2026-03-06.md`
 - Detailed strategy handoff:
-  - `/Users/mini/crypto_algo/UNRESTRICTED_ALGO_45D_HANDOFF_2026-03-06.md`
+  - `/Users/mini/crypto_algo_autoresearch_agent/UNRESTRICTED_ALGO_45D_HANDOFF_2026-03-06.md`

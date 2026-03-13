@@ -19,7 +19,7 @@ class Position:
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Bear-market short engine backtest (v1)")
-    p.add_argument("--data-json", type=Path, default=Path("/Users/mini/crypto_algo/state_live/binance_extended_365d.json"))
+    p.add_argument("--data-json", type=Path, default=Path("/Users/mini/crypto_algo_autoresearch_agent/state_live/binance_extended_365d.json"))
     p.add_argument("--cost-bps", type=float, default=5.0)
     p.add_argument("--rebalance-days", type=int, default=3)
     p.add_argument("--n-shorts", type=int, default=5)

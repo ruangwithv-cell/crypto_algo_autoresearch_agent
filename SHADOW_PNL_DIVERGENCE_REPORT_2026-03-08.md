@@ -18,7 +18,7 @@ This affects both short and long tracking because both trackers consume the same
 - This mismatch occurred on multiple rows.
 
 Relevant file:
-- `/Users/mini/crypto_algo/state_live/unrestricted_shadow_pnl_daily.csv`
+- `/Users/mini/crypto_algo_autoresearch_agent/state_live/unrestricted_shadow_pnl_daily.csv`
 
 ## 3) Evidence
 ### 3.1 Tracker output mismatch
@@ -36,7 +36,7 @@ Dataset inspection showed:
 - `GIGGLE` present
 
 Relevant file:
-- `/Users/mini/crypto_algo/state_live/binance_unrestricted_365d.json`
+- `/Users/mini/crypto_algo_autoresearch_agent/state_live/binance_unrestricted_365d.json`
 
 ### 3.3 Concrete contribution check (example)
 For `GIGGLE` at prior short weight `9.95%`:
@@ -62,11 +62,11 @@ Runner updated to remove universe cap:
 - Changed `--max-symbols 150` -> `--max-symbols 0`
 
 File changed:
-- `/Users/mini/crypto_algo/run_unrestricted_daily_telegram.sh`
+- `/Users/mini/crypto_algo_autoresearch_agent/run_unrestricted_daily_telegram.sh`
 
 Why this fixes both sides:
 - Both short and long shadow trackers read the same refreshed dataset file:
-  - `/Users/mini/crypto_algo/state_live/binance_unrestricted_365d.json`
+  - `/Users/mini/crypto_algo_autoresearch_agent/state_live/binance_unrestricted_365d.json`
 
 ## 6) Compatibility / Data Continuity
 - No schema-breaking changes were introduced.

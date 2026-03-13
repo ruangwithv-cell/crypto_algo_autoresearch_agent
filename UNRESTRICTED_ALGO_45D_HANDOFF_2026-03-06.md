@@ -1,6 +1,6 @@
 # Unrestricted Short Algo Handoff (45-Day Live Plan)
 Date: 2026-03-06  
-Repo: `/Users/mini/crypto_algo`  
+Repo: `/Users/mini/crypto_algo_autoresearch_agent`  
 Strategy ID: `bear_unrestricted_v1`
 
 ## 1) What This System Is
@@ -15,7 +15,7 @@ Core intent:
 
 ## 2) Current Production-Like Pipeline
 Main runner:
-- `/Users/mini/crypto_algo/run_unrestricted_daily_telegram.sh`
+- `/Users/mini/crypto_algo_autoresearch_agent/run_unrestricted_daily_telegram.sh`
 
 It runs these steps in order:
 1. Refresh data from Binance futures universe (`max-symbols=150`, 365d, 1d bars)
@@ -25,12 +25,12 @@ It runs these steps in order:
 5. Send compact PnL summary as second Telegram message
 
 Supporting modules:
-- Data pull: `/Users/mini/crypto_algo/crypto_algo/binance_data_extender.py`
-- Signal + backtest: `/Users/mini/crypto_algo/crypto_algo/bear_unrestricted_backtest.py`
-- Live memo generation: `/Users/mini/crypto_algo/crypto_algo/bear_unrestricted_live.py`
-- Shadow PnL ledger: `/Users/mini/crypto_algo/crypto_algo/shadow_pnl_daily.py`
-- PnL summary text: `/Users/mini/crypto_algo/crypto_algo/shadow_pnl_summary.py`
-- Telegram sender (OpenClaw token): `/Users/mini/crypto_algo/crypto_algo/telegram_notify.py`
+- Data pull: `/Users/mini/crypto_algo_autoresearch_agent/crypto_algo/binance_data_extender.py`
+- Signal + backtest: `/Users/mini/crypto_algo_autoresearch_agent/crypto_algo/bear_unrestricted_backtest.py`
+- Live memo generation: `/Users/mini/crypto_algo_autoresearch_agent/crypto_algo/bear_unrestricted_live.py`
+- Shadow PnL ledger: `/Users/mini/crypto_algo_autoresearch_agent/crypto_algo/shadow_pnl_daily.py`
+- PnL summary text: `/Users/mini/crypto_algo_autoresearch_agent/crypto_algo/shadow_pnl_summary.py`
+- Telegram sender (OpenClaw token): `/Users/mini/crypto_algo_autoresearch_agent/crypto_algo/telegram_notify.py`
 
 ## 3) How Selection Works (Decision by Decision)
 All rules are deterministic.
@@ -123,18 +123,18 @@ Shadow PnL marks yesterday’s held weights to today’s close:
 - Cumulative shadow NAV
 
 Files:
-- State: `/Users/mini/crypto_algo/state_live/unrestricted_shadow_pnl_state.json`
-- Daily history: `/Users/mini/crypto_algo/state_live/unrestricted_shadow_pnl_daily.csv`
-- Telegram summary text: `/Users/mini/crypto_algo/state_live/unrestricted_shadow_pnl_latest.txt`
+- State: `/Users/mini/crypto_algo_autoresearch_agent/state_live/unrestricted_shadow_pnl_state.json`
+- Daily history: `/Users/mini/crypto_algo_autoresearch_agent/state_live/unrestricted_shadow_pnl_daily.csv`
+- Telegram summary text: `/Users/mini/crypto_algo_autoresearch_agent/state_live/unrestricted_shadow_pnl_latest.txt`
 
 ## 5) Current Backtest Snapshot (Full-Universe, 1-Day Rebalance)
 Data file:
-- `/Users/mini/crypto_algo/state_live/binance_unrestricted_365d.json`
+- `/Users/mini/crypto_algo_autoresearch_agent/state_live/binance_unrestricted_365d.json`
 
 Saved reports:
-- `/Users/mini/crypto_algo/state_live/bear_unrestricted_fulluni_30d_rebal1.json`
-- `/Users/mini/crypto_algo/state_live/bear_unrestricted_fulluni_90d_rebal1.json`
-- `/Users/mini/crypto_algo/state_live/bear_unrestricted_fulluni_365d_rebal1.json`
+- `/Users/mini/crypto_algo_autoresearch_agent/state_live/bear_unrestricted_fulluni_30d_rebal1.json`
+- `/Users/mini/crypto_algo_autoresearch_agent/state_live/bear_unrestricted_fulluni_90d_rebal1.json`
+- `/Users/mini/crypto_algo_autoresearch_agent/state_live/bear_unrestricted_fulluni_365d_rebal1.json`
 
 Performance vs EW short benchmark:
 - 30d Sharpe: `2.2675` vs EW `-1.2689`
@@ -226,14 +226,14 @@ Relative failure vs benchmark basket (any one triggers FAIL):
 ## 9) Resume Checklist (After Break)
 If work pauses, restart with this sequence:
 1. Confirm latest data file exists and updates:  
-   `/Users/mini/crypto_algo/state_live/binance_unrestricted_365d.json`
+   `/Users/mini/crypto_algo_autoresearch_agent/state_live/binance_unrestricted_365d.json`
 2. Run one manual cycle:  
-   `cd /Users/mini/crypto_algo && ./run_unrestricted_daily_telegram.sh`
+   `cd /Users/mini/crypto_algo_autoresearch_agent && ./run_unrestricted_daily_telegram.sh`
 3. Check latest memo:  
-   `/Users/mini/crypto_algo/state_live/unrestricted_latest_action_memo.txt`
+   `/Users/mini/crypto_algo_autoresearch_agent/state_live/unrestricted_latest_action_memo.txt`
 4. Check PnL state + CSV:
-   - `/Users/mini/crypto_algo/state_live/unrestricted_shadow_pnl_state.json`
-   - `/Users/mini/crypto_algo/state_live/unrestricted_shadow_pnl_daily.csv`
+   - `/Users/mini/crypto_algo_autoresearch_agent/state_live/unrestricted_shadow_pnl_state.json`
+   - `/Users/mini/crypto_algo_autoresearch_agent/state_live/unrestricted_shadow_pnl_daily.csv`
 5. Re-run backtests for sanity:
    - 30/90/365 windows with same fixed params
 6. Only then consider any model changes.
@@ -295,7 +295,7 @@ Recommendation:
   - `~/.openclaw/openclaw.json` (account default `rabbit`)
   - chat id override via `~/.env.crypto_algo_telegram`
 - Daily scheduler plist prepared at:
-  - `/Users/mini/crypto_algo/com.rv.cryptoalgo.unrestricted.daily.plist`
+  - `/Users/mini/crypto_algo_autoresearch_agent/com.rv.cryptoalgo.unrestricted.daily.plist`
 - In this environment, `launchctl` may show load/bootstrap I/O errors; manual local bootstrap is required on machine shell.
 
 ---

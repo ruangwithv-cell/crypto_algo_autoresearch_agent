@@ -20,7 +20,7 @@ class Position:
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Unrestricted short selector backtest")
-    p.add_argument("--data-json", type=Path, default=Path("/Users/mini/crypto_algo/state_live/binance_extended_365d.json"))
+    p.add_argument("--data-json", type=Path, default=Path("/Users/mini/crypto_algo_autoresearch_agent/state_live/binance_extended_365d.json"))
     p.add_argument("--lookback-days", type=int, default=90)
     p.add_argument("--rebalance-days", type=int, default=3)
     p.add_argument("--n-shorts-min", type=int, default=4)

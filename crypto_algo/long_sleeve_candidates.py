@@ -10,7 +10,7 @@ from .bear_unrestricted_backtest import _build_daily, _closes, _eligible, _ret, 
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Build long-sleeve candidates from top-K liquid universe")
-    p.add_argument("--data-json", type=Path, default=Path("/Users/mini/crypto_algo/state_live/binance_unrestricted_365d.json"))
+    p.add_argument("--data-json", type=Path, default=Path("/Users/mini/crypto_algo_autoresearch_agent/state_live/binance_unrestricted_365d.json"))
     p.add_argument("--top-k", type=int, default=200, help="Top-K eligible symbols by recent median dollar volume")
     p.add_argument("--n-longs", type=int, default=10)
     p.add_argument("--gross-long", type=float, default=0.85)
@@ -19,7 +19,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--score-threshold", type=float, default=0.15)
     p.add_argument("--kelly-fraction", type=float, default=0.5)
     p.add_argument("--kelly-max-scale", type=float, default=1.5)
-    p.add_argument("--output-json", type=Path, default=Path("/Users/mini/crypto_algo/state_live/long_sleeve_top200_latest.json"))
+    p.add_argument("--output-json", type=Path, default=Path("/Users/mini/crypto_algo_autoresearch_agent/state_live/long_sleeve_top200_latest.json"))
     return p.parse_args()
 
 

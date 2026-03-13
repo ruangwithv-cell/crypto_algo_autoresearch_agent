@@ -1,6 +1,6 @@
 # Crypto Algo Research Handoff Report
 Date: 2026-03-06
-Workspace: `/Users/mini/crypto_algo`
+Workspace: `/Users/mini/crypto_algo_autoresearch_agent`
 Prepared for: external expert review
 
 ## 1) Objective
@@ -164,31 +164,31 @@ Still needed for institutional-grade validation:
 python3 -m crypto_algo.binance_data_extender \
   --symbols ENA,FARTCOIN,ARB,OP,GALA,RIVER,NEAR,WIF,FIL,LDO,SPX \
   --days 365 --interval 1d \
-  --output /Users/mini/crypto_algo/state_live/binance_extended_365d.json
+  --output /Users/mini/crypto_algo_autoresearch_agent/state_live/binance_extended_365d.json
 ```
 
 ### Run bear_v2_meta tuned
 ```bash
 python3 -m crypto_algo.bear_v2_meta_backtest \
-  --data-json /Users/mini/crypto_algo/state_live/binance_extended_365d.json \
+  --data-json /Users/mini/crypto_algo_autoresearch_agent/state_live/binance_extended_365d.json \
   --lookback-days 90 \
   --rebalance-days 3 \
   --n-shorts-min 3 --n-shorts-max 6 \
   --cost-bps 5 \
   --persistence-runs 1 \
   --spread-threshold 0.25 \
-  --output-json /Users/mini/crypto_algo/state_live/bear_v2_meta_tuned_90d.json
+  --output-json /Users/mini/crypto_algo_autoresearch_agent/state_live/bear_v2_meta_tuned_90d.json
 ```
 
 ### Run benchmark-capable baseline
 ```bash
 python3 -m crypto_algo.bear_v1_backtest \
-  --data-json /Users/mini/crypto_algo/state_live/binance_extended_365d.json \
+  --data-json /Users/mini/crypto_algo_autoresearch_agent/state_live/binance_extended_365d.json \
   --lookback-days 90 \
   --rebalance-days 3 \
   --n-shorts 5 \
   --cost-bps 5 \
-  --output-json /Users/mini/crypto_algo/state_live/bear_v1_backtest_90d.json
+  --output-json /Users/mini/crypto_algo_autoresearch_agent/state_live/bear_v1_backtest_90d.json
 ```
 
 ---

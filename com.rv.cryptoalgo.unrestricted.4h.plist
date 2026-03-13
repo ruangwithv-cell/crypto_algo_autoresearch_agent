@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.rv.cryptoalgo.unrestricted.4h</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/zsh</string>
+    <string>/Users/mini/crypto_algo_autoresearch_agent/run_unrestricted_daily_telegram.sh</string>
+  </array>
+
+  <key>WorkingDirectory</key>
+  <string>/Users/mini/crypto_algo_autoresearch_agent</string>
+
+  <key>StartInterval</key>
+  <integer>14400</integer>
+
+  <key>RunAtLoad</key>
+  <true/>
+
+  <key>StandardOutPath</key>
+  <string>/Users/mini/crypto_algo_autoresearch_agent/state_live/logs/unrestricted_4h.out.log</string>
+
+  <key>StandardErrorPath</key>
+  <string>/Users/mini/crypto_algo_autoresearch_agent/state_live/logs/unrestricted_4h.err.log</string>
+</dict>
+</plist>

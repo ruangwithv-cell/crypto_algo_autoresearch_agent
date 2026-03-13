@@ -8,11 +8,11 @@
   <key>ProgramArguments</key>
   <array>
     <string>/bin/zsh</string>
-    <string>/Users/mini/crypto_algo/run_live_from_v2.sh</string>
+    <string>/Users/mini/crypto_algo_autoresearch_agent/run_live_from_v2.sh</string>
   </array>
 
   <key>WorkingDirectory</key>
-  <string>/Users/mini/crypto_algo</string>
+  <string>/Users/mini/crypto_algo_autoresearch_agent</string>
 
   <key>StartInterval</key>
   <integer>28800</integer>
@@ -21,9 +21,9 @@
   <true/>
 
   <key>StandardOutPath</key>
-  <string>/Users/mini/crypto_algo/state_live/logs/cryptoalgo.out.log</string>
+  <string>/Users/mini/crypto_algo_autoresearch_agent/state_live/logs/cryptoalgo.out.log</string>
 
   <key>StandardErrorPath</key>
-  <string>/Users/mini/crypto_algo/state_live/logs/cryptoalgo.err.log</string>
+  <string>/Users/mini/crypto_algo_autoresearch_agent/state_live/logs/cryptoalgo.err.log</string>
 </dict>
 </plist>

@@ -16,9 +16,9 @@ Objective: test multiple independent token-selection approaches under the same e
 - Combines trend, breakdown, relative weakness, and carry into one score.
 
 ## Backtest Outputs
-- 30d: `/Users/mini/crypto_algo/state_live/selection_lab_30d.json`
-- 90d: `/Users/mini/crypto_algo/state_live/selection_lab_90d.json`
-- 365d: `/Users/mini/crypto_algo/state_live/selection_lab_365d.json`
+- 30d: `/Users/mini/crypto_algo_autoresearch_agent/state_live/selection_lab_30d.json`
+- 90d: `/Users/mini/crypto_algo_autoresearch_agent/state_live/selection_lab_90d.json`
+- 365d: `/Users/mini/crypto_algo_autoresearch_agent/state_live/selection_lab_365d.json`
 
 ## Result Snapshot (Total Return)
 - 30d:
@@ -47,6 +47,6 @@ Reason:
 - Strong Sharpe profile without being overly concentrated in one regime archetype.
 
 ## Final Test Reports (carry_pressure)
-- 30d: `/Users/mini/crypto_algo/state_live/bear_v2_final_30d.json`
-- 90d: `/Users/mini/crypto_algo/state_live/bear_v2_final_90d.json`
-- 365d: `/Users/mini/crypto_algo/state_live/bear_v2_final_365d.json`
+- 30d: `/Users/mini/crypto_algo_autoresearch_agent/state_live/bear_v2_final_30d.json`
+- 90d: `/Users/mini/crypto_algo_autoresearch_agent/state_live/bear_v2_final_90d.json`
+- 365d: `/Users/mini/crypto_algo_autoresearch_agent/state_live/bear_v2_final_365d.json`

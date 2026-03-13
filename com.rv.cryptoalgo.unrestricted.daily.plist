@@ -8,11 +8,11 @@
   <key>ProgramArguments</key>
   <array>
     <string>/bin/zsh</string>
-    <string>/Users/mini/crypto_algo/run_unrestricted_daily_telegram.sh</string>
+    <string>/Users/mini/crypto_algo_autoresearch_agent/run_unrestricted_daily_telegram.sh</string>
   </array>
 
   <key>WorkingDirectory</key>
-  <string>/Users/mini/crypto_algo</string>
+  <string>/Users/mini/crypto_algo_autoresearch_agent</string>
 
   <key>StartCalendarInterval</key>
   <dict>
@@ -22,9 +22,9 @@
     <integer>0</integer>
   </dict>
   <key>StandardOutPath</key>
-  <string>/Users/mini/crypto_algo/state_live/logs/unrestricted_daily.out.log</string>
+  <string>/Users/mini/crypto_algo_autoresearch_agent/state_live/logs/unrestricted_daily.out.log</string>
 
   <key>StandardErrorPath</key>
-  <string>/Users/mini/crypto_algo/state_live/logs/unrestricted_daily.err.log</string>
+  <string>/Users/mini/crypto_algo_autoresearch_agent/state_live/logs/unrestricted_daily.err.log</string>
 </dict>
 </plist>

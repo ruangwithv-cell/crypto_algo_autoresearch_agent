@@ -1,7 +1,7 @@
 #!/bin/zsh
 set -euo pipefail
 
-BASE="/Users/mini/crypto_algo"
+BASE="/Users/mini/crypto_algo_autoresearch_agent"
 STATE="$BASE/state_live"
 DATE_TAG=$(date -u +"%Y%m%dT%H%M%SZ")
 

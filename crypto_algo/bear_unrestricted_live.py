@@ -11,9 +11,9 @@ from .bear_unrestricted_backtest import _build_daily, _eligible, _regime, _targe
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Run one live signal step for bear_unrestricted_v1")
-    p.add_argument("--data-json", type=Path, default=Path("/Users/mini/crypto_algo/state_live/binance_unrestricted_365d.json"))
-    p.add_argument("--memo-path", type=Path, default=Path("/Users/mini/crypto_algo/state_live/unrestricted_latest_action_memo.txt"))
-    p.add_argument("--state-json", type=Path, default=Path("/Users/mini/crypto_algo/state_live/unrestricted_live_state.json"))
+    p.add_argument("--data-json", type=Path, default=Path("/Users/mini/crypto_algo_autoresearch_agent/state_live/binance_unrestricted_365d.json"))
+    p.add_argument("--memo-path", type=Path, default=Path("/Users/mini/crypto_algo_autoresearch_agent/state_live/unrestricted_latest_action_memo.txt"))
+    p.add_argument("--state-json", type=Path, default=Path("/Users/mini/crypto_algo_autoresearch_agent/state_live/unrestricted_live_state.json"))
     p.add_argument("--n-shorts-min", type=int, default=4)
     p.add_argument("--n-shorts-max", type=int, default=10)
     p.add_argument("--min-history-bars", type=int, default=120)

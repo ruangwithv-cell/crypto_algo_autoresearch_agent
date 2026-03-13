@@ -12,7 +12,7 @@ from .long_sleeve_candidates import build_long_sleeve
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Record long sleeve scenarios for top50/top100/top200")
     p.add_argument("--data-json", type=Path, required=True)
-    p.add_argument("--state-dir", type=Path, default=Path("/Users/mini/crypto_algo/state_live"))
+    p.add_argument("--state-dir", type=Path, default=Path("/Users/mini/crypto_algo_autoresearch_agent/state_live"))
     p.add_argument("--n-longs", type=int, default=10)
     p.add_argument("--gross-long", type=float, default=0.85)
     p.add_argument("--min-history-bars", type=int, default=120)

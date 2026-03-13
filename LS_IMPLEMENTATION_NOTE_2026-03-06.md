@@ -17,7 +17,7 @@ python3 -m crypto_algo.ls_backtest \
   --n-longs 6 \
   --n-shorts 6 \
   --min-score 0.10 \
-  --output-json /Users/mini/crypto_algo/state_live/ls_backtest_default.json
+  --output-json /Users/mini/crypto_algo_autoresearch_agent/state_live/ls_backtest_default.json
 ```
 
 Live proposal:
@@ -28,7 +28,7 @@ python3 -m crypto_algo.ls_live \
 ```
 
 ## Current Backtest Snapshot
-Source: `/Users/mini/crypto_algo/state_live/ls_backtest_default.json`
+Source: `/Users/mini/crypto_algo_autoresearch_agent/state_live/ls_backtest_default.json`
 - period: 2026-02-01 to 2026-03-06 (~32.9 days)
 - total return: -1.43%
 - sharpe: -2.93
